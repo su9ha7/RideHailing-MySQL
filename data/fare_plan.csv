@@ -1,0 +1,6 @@
+vehicle_type,base_fare,per_km,per_min,min_fare
+Bike,20,6.0,1.0,25
+Auto,30,12.0,1.0,40
+Hatchback,50,14.0,1.5,80
+Sedan,60,16.0,1.75,100
+SUV,80,20.0,2.0,150

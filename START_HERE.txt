@@ -1,0 +1,27 @@
+RIDE-HAILING ANALYTICS DATA WAREHOUSE (TELANGANA & ANDHRA PRADESH)
+MySQL Project  -  PFS-ONE-004  -  Sai Sudhish Nagireddy
+=====================================================================
+
+1. READ IT (no installation needed)
+   docs/Project_Report.pdf          full report with diagrams and results
+   docs/star_schema_diagram.png     warehouse design
+   docs/architecture_diagram.png    how data flows through the ETL
+   docs/sample_output.txt           output of every script and query
+
+2. RUN IT (MySQL 8.0.19 or newer, about 10 seconds)
+   MySQL Workbench: File > Open SQL Script > ALL_IN_ONE.sql > Execute (lightning bolt)
+   Command line:    mysql -u root -p < ALL_IN_ONE.sql
+   It creates two databases, ride_oltp (source) and ride_dw (warehouse),
+   loads them, runs the analytics and ends with 15 automated tests: all PASS.
+
+3. LIVE DEMO
+   Open LIVE_DEMO.sql and run it step by step (Ctrl+Enter on each step).
+
+4. TRY IT AFTER RUNNING
+   USE ride_dw;
+   SELECT * FROM vw_etl_monitor;                 -- ETL batch history
+   SELECT * FROM dim_customer WHERE customer_id = 148;   -- SCD Type 2 history
+   SELECT city, SUM(net_revenue) FROM vw_zone_daily GROUP BY city WITH ROLLUP;
+   CALL sp_run_tests();                          -- 15 PASS
+
+More detail: README.md

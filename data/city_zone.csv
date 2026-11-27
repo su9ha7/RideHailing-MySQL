@@ -1,0 +1,18 @@
+zone_id,zone_name,area_type,city,state
+1,HITEC City,IT Hub,Hyderabad,Telangana
+2,Gachibowli,IT Hub,Hyderabad,Telangana
+3,Banjara Hills,Commercial,Hyderabad,Telangana
+4,Kukatpally,Residential,Hyderabad,Telangana
+5,Secunderabad,Transit,Hyderabad,Telangana
+6,RGI Airport,Transit,Hyderabad,Telangana
+7,Hanamkonda,Residential,Warangal,Telangana
+8,Kazipet,Transit,Warangal,Telangana
+9,RK Beach,Commercial,Visakhapatnam,Andhra Pradesh
+10,Madhurawada,IT Hub,Visakhapatnam,Andhra Pradesh
+11,Gajuwaka,Residential,Visakhapatnam,Andhra Pradesh
+12,Vizag Airport,Transit,Visakhapatnam,Andhra Pradesh
+13,Benz Circle,Commercial,Vijayawada,Andhra Pradesh
+14,Vijayawada Junction,Transit,Vijayawada,Andhra Pradesh
+15,Gollapudi,Residential,Vijayawada,Andhra Pradesh
+16,Alipiri,Transit,Tirupati,Andhra Pradesh
+17,Tiruchanoor,Residential,Tirupati,Andhra Pradesh
